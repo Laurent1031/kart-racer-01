@@ -1,4 +1,5 @@
-// Lantern Kart GP — hand-in program for the make.fun kart racer bounty.
+// Lantern Kart GP v2 — hand-in program for the make.fun kart racer bounty.
+// v2 polish: unclipped HUD/signs, label de-overlap, confetti behind results.
 // Node 22, standard library only. Copies this repository's game/ and
 // screenshots/ folders into the output directory (/output in the grader,
 // MAKEFUN_OUTPUT_DIR locally) and writes dossier.json there using the
